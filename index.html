@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amisah – Portfolio & Professional Profile</title>
+<meta name="description" content="Content moderator and customer service professional with Law and Education degrees, now building websites. Medan, Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top"><span class="mark">A</span>Amisah</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#community">Community</a>
+    <a class="cta" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HOME -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span>Open to work · Kuala Lumpur from 11 January 2027</p>
+        <h1>Content moderator and customer service professional, now building websites.</h1>
+        <p class="lead">Law and Education degrees, three years of content review in Kuala Lumpur, and eight responsive websites built while learning front-end development.</p>
+        <div class="actions">
+          <a class="btn primary" href="CV_Amisah_Content_Moderator_Final.pdf" download>Download CV</a>
+          <a class="btn ghost" href="#projects">View my projects</a>
+        </div>
+      </div>
+
+      <aside class="queue" id="demo" aria-labelledby="queue-title">
+        <div class="queue-bar"><h2 id="queue-title">Try my review queue</h2><span id="progress">Item 1 of 3</span></div>
+        <div class="queue-body" id="case"></div>
+        <div class="decide" id="decide">
+          <button data-action="approve" class="approve">Approve</button>
+          <button data-action="restrict" class="restrict">Restrict</button>
+          <button data-action="escalate" class="escalate">Escalate</button>
+        </div>
+        <div class="result" id="result" aria-live="polite"></div>
+        <p class="note">Fictional sample items. Keys 1, 2, 3 also work.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <ul>
+      <li><strong>Content review</strong><span>3 years, EVO Business Consulting, Kuala Lumpur</span></li>
+      <li><strong>Customer service</strong><span>5+ years across Indonesia and Malaysia</span></li>
+      <li><strong>Languages</strong><span>Indonesian (native), Malay (fluent), English (professional)</span></li>
+      <li><strong>Projects</strong><span>8 responsive websites, live online</span></li>
+    </ul>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="about">
+      <div class="photo"><span aria-hidden="true">A</span><img id="photo" alt="Portrait of Amisah" loading="lazy"></div>
+      <div>
+        <h2>About me</h2>
+        <p>I am Amisah, a content reviewer and customer service professional with Law and Education degrees. I reviewed content in Kuala Lumpur for three years, and I keep learning: I have taken web development and AI courses and built eight websites on my own.</p>
+        <p>I work hard, finish what I start, and I am ready to give my best to your Trust &amp; Safety team.</p>
+        <div class="actions">
+          <a class="btn solid" href="CV_Amisah_Content_Moderator_Final.pdf" download>Download CV</a>
+          <a class="btn line" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </div>
+    <h3 class="sub">How I meet the requirements</h3>
+    <ul class="fit" id="fit"></ul>
+    <h3 class="sub">Tools I use</h3>
+    <ul class="chips" id="tools"></ul>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section alt">
+    <div class="wrap">
+      <h2>Education &amp; training</h2>
+      <p class="intro">Law and Education shape how I work: rules first, clear structure, and people in mind.</p>
+      <div class="cards two" id="education-list"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <p class="intro">Responsive sites built with HTML, CSS and JavaScript, plus one full-stack site with PHP.</p>
+    <ul class="projects" id="projects-list"></ul>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section alt">
+    <div class="wrap">
+      <h2>Certificates</h2>
+      <p class="intro">Select a certificate to open the full image.</p>
+      <div id="cert-groups"></div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" class="section">
+    <h2>Leadership &amp; community</h2>
+    <div class="cards" id="community-list"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <h2>Let's talk about the role</h2>
+      <p>Ready for onsite work in Kuala Lumpur on 24/7 rotational shifts from 11 January 2027.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:ra.amisah@gmail.com">ra.amisah@gmail.com</a>
+        <a class="btn ghost" href="tel:+6282170718228">+62 821 7071 8228</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/amisah-amisah/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Amisahbyte" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><p>© 2026 Amisah · Portfolio &amp; Professional Profile · Medan, Indonesia</p></footer>
+
+<dialog id="viewer" aria-label="Certificate"><button id="close" aria-label="Close">×</button><img id="viewer-img" alt=""></dialog>
+<script src="script.js"></script>
+</body>
+</html>
