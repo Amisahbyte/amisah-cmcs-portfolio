@@ -20,8 +20,8 @@ const EDUCATION = [
     text: "Educational management and leadership. It trained me to structure information, analyze it carefully and explain it clearly." },
   { title: "Bachelor of Law", date: "Sep 2004 – Feb 2008", org: "Universitas Islam Sumatera Utara (UISU)",
     text: "Regulations, legal compliance and risk management. I learned to read rules closely and put safety, fairness and ethics first." },
-  { title: "Technology training", date: "2025 – Present", org: "Skilvul Women Innovation · IBM SkillsBuild · self-paced study", featured: true,
-    text: "Structured courses and independent study in HTML, CSS, JavaScript and AI literacy, with Python and PHP in progress. Focused on front-end development, responsive layouts and clean user interfaces." }
+  { title: "Technology training", date: "8 Jun – 9 Dec 2026", org: "Perempuan Inovasi 2026 · IBM SkillsBuild · AI Full Stack Web Development Bootcamp 2026 · Scholarship Recipient", featured: true,
+    text: "Intensive training in digital product innovation, design thinking, user research, BRD/PRD, user flows, wireframing, UI design, prototyping, frontend and backend development, databases, authentication, AI integration, testing, and deployment." }
 ];
 
 const PROJECTS = [
