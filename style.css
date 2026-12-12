@@ -128,6 +128,17 @@ footer p{margin:0}
 }
 @media (prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}}
 
+/* Fix: projects responsive */
+.projects li{min-width:0}
+
+@media (max-width:960px){
+  .projects{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (max-width:640px){
+  .projects{grid-template-columns:1fr}
+}
+
 /* buttons on light backgrounds */
 .btn.solid{background:var(--ink);color:#fff}.btn.solid:hover{background:var(--teal)}
 .btn.line{border-color:var(--ink);color:var(--ink)}.btn.line:hover{background:var(--ink);color:#fff}
